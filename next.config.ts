@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
   },
+  outputFileTracingIncludes: {
+    "/api/triage": ["./prompts/extractor/**/*"],
+  },
   turbopack: {
     rules: {
       "*.css": {
